@@ -1,0 +1,7 @@
+/.local/
+/build/
+/run
+/vex
+*.o
+*.exe
+.DS_Store
